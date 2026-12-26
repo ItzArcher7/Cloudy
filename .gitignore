@@ -1,0 +1,7 @@
+.env
+*.keystore
+*.jks
+__pycache__/
+.venv/
+build/
+.dart_tool/
